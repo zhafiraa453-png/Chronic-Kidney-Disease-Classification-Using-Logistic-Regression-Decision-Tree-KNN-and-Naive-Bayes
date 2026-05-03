@@ -1,0 +1,2 @@
+# Chronic-Kidney-Disease-Classification-Using-Logistic-Regression-Decision-Tree-KNN-and-Naive-Bayes
+Chronic Kidney Disease classification using Logistic Regression, Decision Tree, KNN, and Naïve Bayes with SMOTE. Evaluated using AUC on Kaggle dataset (1,659 samples, 54 features). Results show LR and NB perform best, but class imbalance remains a challenge affecting minority recall and model generalization.
